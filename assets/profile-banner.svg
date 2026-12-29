@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Malang — Build tools that work.</title>
+  <desc id="banner-desc">A dark personal banner with a warm peach pixel motif and a mint signal accent. The headline reads: Build tools that work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091018"/>
+      <stop offset="0.58" stop-color="#0E1A23"/>
+      <stop offset="1" stop-color="#15242E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#E9A27D" stop-opacity="0.18"/>
+      <stop offset="0.52" stop-color="#E9A27D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#E9A27D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101D27"/>
+      <stop offset="1" stop-color="#0C151D"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4BA9B"/>
+      <stop offset="0.55" stop-color="#E8A27C"/>
+      <stop offset="1" stop-color="#D6815E"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E7F0F7" stroke-opacity="0.045"/>
+    </pattern>
+    <pattern id="panel-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18" fill="none" stroke="#DDE9F2" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#6BD9C0" stroke-linecap="round">
+    <path d="M0 280C205 236 338 326 540 285S932 248 1200 292" stroke-opacity="0.13" stroke-width="1.5"/>
+    <path d="M592 154H645V110H814" stroke-opacity="0.38" stroke-width="1.5"/>
+    <path d="M666 218H724V256H814" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="2 8"/>
+  </g>
+  <g>
+    <circle cx="592" cy="154" r="4" fill="#F0AE89"/>
+    <circle cx="645" cy="154" r="4" fill="#6BD9C0"/>
+    <circle cx="645" cy="110" r="4" fill="#6BD9C0"/>
+    <circle cx="814" cy="110" r="4" fill="#6BD9C0" fill-opacity="0.6"/>
+    <rect x="720" y="105" width="60" height="11" rx="5.5" fill="#6BD9C0" fill-opacity="0.12"/>
+    <text x="750" y="114" fill="#83E3CD" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" text-anchor="middle">SHIP</text>
+    <circle cx="814" cy="218" r="3" fill="#E9A27D" fill-opacity="0.55"/>
+    <circle cx="814" cy="256" r="3" fill="#6BD9C0" fill-opacity="0.55"/>
+  </g>
+
+  <g>
+    <rect x="44" y="64" width="4" height="82" rx="2" fill="#E8A27C"/>
+    <rect x="36" y="54" width="8" height="8" rx="2" fill="#6BD9C0" fill-opacity="0.8"/>
+    <text x="72" y="82" fill="#E9B195" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="3.2">MALANG / Q253595422</text>
+    <text x="70" y="155" fill="#F4F1E9" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="64" font-weight="760" letter-spacing="-2">Build tools</text>
+    <text x="70" y="219" fill="#F4F1E9" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="64" font-weight="760" letter-spacing="-2">that <tspan fill="#F2B493">work.</tspan></text>
+    <rect x="72" y="237" width="106" height="4" rx="2" fill="#6BD9C0" fill-opacity="0.88"/>
+    <rect x="186" y="237" width="18" height="4" rx="2" fill="#E8A27C"/>
+    <text x="72" y="273" fill="#C6CFD8" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="19" font-weight="500">AI Agent 工具 · DeepSeek Harness 插件 · 提示词工程 · 多智能体</text>
+    <text x="72" y="299" fill="#7E909F" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">OPEN SOURCE / PRACTICAL / LOCAL-FIRST</text>
+  </g>
+
+  <g>
+    <rect x="858" y="36" width="278" height="248" rx="28" fill="url(#panel)" stroke="#E3EEF6" stroke-opacity="0.16"/>
+    <rect x="859" y="37" width="276" height="246" rx="27" fill="url(#panel-grid)"/>
+    <g fill="#9FB1BF" opacity="0.72">
+      <circle cx="887" cy="62" r="3.5"/>
+      <circle cx="903" cy="62" r="3.5"/>
+      <circle cx="919" cy="62" r="3.5"/>
+    </g>
+    <text x="1111" y="66" fill="#8EA0AE" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="11" font-weight="600" letter-spacing="2" text-anchor="end">PIXEL / 01</text>
+
+    <g>
+      <rect x="922" y="86" width="148" height="24" rx="6" fill="url(#peach)"/>
+      <rect x="922" y="117" width="24" height="24" rx="6" fill="#E8A27C"/>
+      <rect x="1046" y="117" width="24" height="24" rx="6" fill="#D6815E"/>
+      <rect x="922" y="148" width="24" height="24" rx="6" fill="#F2B493"/>
+      <rect x="1046" y="148" width="24" height="24" rx="6" fill="#E8A27C"/>
+      <rect x="922" y="179" width="24" height="24" rx="6" fill="#D6815E"/>
+      <rect x="1046" y="179" width="24" height="24" rx="6" fill="#F2B493"/>
+      <rect x="922" y="210" width="148" height="24" rx="6" fill="url(#peach)"/>
+      <rect x="1080" y="213" width="22" height="22" rx="6" fill="#6BD9C0"/>
+    </g>
+    <text x="1080" y="269" fill="#9CAEBB" font-family="Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif" font-size="10.5" font-weight="650" letter-spacing="1.9" text-anchor="end">SHIP · TEST · ITERATE</text>
+    <rect x="887" y="259" width="42" height="2" rx="1" fill="#6BD9C0" fill-opacity="0.55"/>
+  </g>
+
+  <g fill="#E8A27C" opacity="0.45">
+    <rect x="1158" y="22" width="6" height="6" rx="1.5"/>
+    <rect x="1170" y="22" width="6" height="6" rx="1.5" fill="#6BD9C0"/>
+    <rect x="1170" y="34" width="6" height="6" rx="1.5"/>
+  </g>
+</svg>
