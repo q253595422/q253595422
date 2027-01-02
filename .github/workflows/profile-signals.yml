@@ -1,0 +1,49 @@
+name: Update profile signals
+
+on:
+  schedule:
+    - cron: "23 19 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/profile-signals.mjs"
+      - "scripts/profile-signals.test.mjs"
+      - "scripts/build-profile-assets.mjs"
+      - "assets/avatar.jpg"
+      - ".github/workflows/profile-signals.yml"
+
+concurrency:
+  group: profile-signals
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify signal renderer
+        run: node --test scripts/profile-signals.test.mjs
+      - name: Refresh GitHub signals and self-hosted cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/profile-signals.mjs
+          node scripts/build-profile-assets.mjs
+      - name: Commit updated signals when changed
+        run: |
+          if git diff --quiet -- assets docs/assets/signals.js; then
+            echo "Profile signals are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets docs/assets/signals.js
+          git commit -m "chore: refresh profile signals"
+          git push

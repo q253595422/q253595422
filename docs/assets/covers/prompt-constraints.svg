@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt Constraints — six layers, one prompt</title>
+  <desc id="desc">A porcelain editorial cover with six concentric constraint rings and a typographic prompt card.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f2ea"/>
+      <stop offset=".55" stop-color="#efe7dc"/>
+      <stop offset="1" stop-color="#e7d9c8"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d88461"/>
+      <stop offset="1" stop-color="#b95d42"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1c2a33" stroke-opacity=".075"/>
+    </pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#442b1e" flood-opacity=".16"/></filter>
+    <style>
+      text{font-family:Manrope,"PingFang SC",Arial,sans-serif}
+      .serif{font-family:"Instrument Serif","Iowan Old Style",Georgia,serif}
+      .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em}
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="32" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="32" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="538" rx="31" fill="none" stroke="#1d2b33" stroke-opacity=".15"/>
+  <circle cx="748" cy="260" r="230" fill="#e8a27c" fill-opacity=".14"/>
+
+  <g class="mono" fill="#52636e" font-size="10.5">
+    <text x="52" y="56">MALANG / SELECTED WORK 02</text>
+    <text x="908" y="56" text-anchor="end">SIX LAYERS / ONE PROMPT</text>
+  </g>
+  <rect x="52" y="78" width="66" height="3" rx="1.5" fill="#bf6849"/>
+
+  <text x="50" y="172" class="serif" font-size="82" fill="#18232b">Prompt</text>
+  <text x="50" y="244" class="serif" font-size="82" font-style="italic" fill="#bf6849">Constraints</text>
+  <text x="54" y="292" font-size="17" font-weight="600" fill="#35444e">Turn vague ideas into executable prompts.</text>
+  <text x="54" y="320" font-size="13" fill="#6f7c84">Subject · composition · lens · light · palette · motion</text>
+
+  <g transform="translate(54 378)">
+    <rect width="274" height="80" rx="16" fill="#fbf8f3" stroke="#1e2b33" stroke-opacity=".13" filter="url(#shadow)"/>
+    <text x="18" y="26" class="mono" font-size="8" fill="#9a765f">LIVE PROMPT / 6 OF 6</text>
+    <text x="18" y="49" font-size="11.5" font-weight="600" fill="#27353d">A solitary portrait, centered in a quiet frame,</text>
+    <text x="18" y="66" font-size="11.5" font-weight="600" fill="#27353d">lit by porcelain daylight, caught mid-motion.</text>
+  </g>
+
+  <!-- radial constraint instrument -->
+  <g transform="translate(718 268)">
+    <circle r="170" fill="none" stroke="#1f2d35" stroke-opacity=".14"/>
+    <circle r="144" fill="none" stroke="#1f2d35" stroke-opacity=".11" stroke-dasharray="2 8"/>
+    <circle r="118" fill="none" stroke="#bf6849" stroke-opacity=".46"/>
+    <circle r="92" fill="none" stroke="#1f2d35" stroke-opacity=".13"/>
+    <circle r="66" fill="#1b2b34"/>
+    <circle r="66" fill="none" stroke="#6bd9c0" stroke-opacity=".46"/>
+    <text x="0" y="-4" text-anchor="middle" class="serif" font-size="52" font-style="italic" fill="#f4f1e9">6</text>
+    <text x="0" y="20" text-anchor="middle" class="mono" font-size="7.5" fill="#8fe7d7">LAYERS</text>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M-152 42A158 158 0 0 1 -48 -150" stroke="#bf6849" stroke-width="8" stroke-opacity=".9"/>
+      <path d="M-28 -154A158 158 0 0 1 130 -88" stroke="#6bd9c0" stroke-width="8" stroke-opacity=".85"/>
+      <path d="M146 -60A158 158 0 0 1 88 132" stroke="#1f2d35" stroke-width="8" stroke-opacity=".75"/>
+      <path d="M70 142A158 158 0 0 1 -92 130" stroke="#d38a6a" stroke-width="8" stroke-opacity=".8"/>
+      <path d="M-120 104A158 158 0 0 1 -158 24" stroke="#6bd9c0" stroke-width="8" stroke-opacity=".5"/>
+    </g>
+
+    <g fill="#f7f2ea" stroke="#1f2d35" stroke-opacity=".28">
+      <circle cx="-152" cy="42" r="6"/>
+      <circle cx="-48" cy="-150" r="6"/>
+      <circle cx="130" cy="-88" r="6"/>
+      <circle cx="88" cy="132" r="6"/>
+      <circle cx="-92" cy="130" r="6"/>
+      <circle cx="-158" cy="24" r="6"/>
+    </g>
+    <g fill="#bf6849">
+      <circle cx="-48" cy="-150" r="3"/>
+      <circle cx="130" cy="-88" r="3"/>
+      <circle cx="-92" cy="130" r="3"/>
+    </g>
+  </g>
+
+  <g class="mono" fill="#64737c" font-size="9">
+    <text x="54" y="494">v1.0.0 / MIT / 8 STARS</text>
+    <text x="906" y="494" text-anchor="end">AGENT SKILL / PROMPT ENGINEERING</text>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">TuanTuan TV — image and video studio for DeepSeek Harness</title>
+  <desc id="desc">An editorial cover with a floating infinite canvas, connected frames and a play control.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081017"/>
+      <stop offset=".58" stop-color="#0d1a24"/>
+      <stop offset="1" stop-color="#142832"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4c2a5"/>
+      <stop offset="1" stop-color="#d47d58"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f1e9" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#f4f1e9" stop-opacity=".04"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#e8a27c" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#e8a27c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#e8f0f5" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+    <style>
+      text{font-family:Manrope,"PingFang SC",Arial,sans-serif}
+      .serif{font-family:"Instrument Serif","Iowan Old Style",Georgia,serif}
+      .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.16em}
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="32" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="32" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="538" rx="31" fill="none" stroke="#e5eff6" stroke-opacity=".14"/>
+  <circle cx="756" cy="270" r="230" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M0 466C200 420 340 498 520 466S820 416 960 450V540H0Z" fill="#6bd9c0" fill-opacity=".045"/>
+
+  <g class="mono" fill="#b8c5cd" font-size="10.5">
+    <text x="52" y="56">MALANG / SELECTED WORK 01</text>
+    <text x="908" y="56" text-anchor="end">OPEN SOURCE / 2027</text>
+  </g>
+  <rect x="52" y="78" width="66" height="3" rx="1.5" fill="#e8a27c"/>
+
+  <text x="50" y="190" class="serif" font-size="88" font-style="italic" fill="#f4f1e9">TuanTuan</text>
+  <text x="50" y="268" class="serif" font-size="88" font-style="italic" fill="#f2c2a5">TV</text>
+  <text x="54" y="318" font-size="17" font-weight="600" fill="#d7dfe5">Image &amp; video studio for DeepSeek Harness</text>
+  <text x="54" y="348" font-size="13" fill="#8ea1ad">Infinite canvas · multi-reference generation · video pipeline</text>
+
+  <g transform="translate(52 430)">
+    <rect width="113" height="31" rx="15.5" fill="#e8a27c" fill-opacity=".15" stroke="#e8a27c" stroke-opacity=".48"/>
+    <text x="56.5" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="#f2c2a5">v1.37.0</text>
+    <rect x="123" width="92" height="31" rx="15.5" fill="#6bd9c0" fill-opacity=".09" stroke="#6bd9c0" stroke-opacity=".34"/>
+    <text x="169" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="#8fe7d7">154 STARS</text>
+    <rect x="225" width="122" height="31" rx="15.5" fill="#f4f1e9" fill-opacity=".05" stroke="#f4f1e9" stroke-opacity=".16"/>
+    <text x="286" y="20" text-anchor="middle" font-size="10" font-weight="600" fill="#b7c5cd">APACHE-2.0</text>
+  </g>
+
+  <!-- floating canvas -->
+  <g transform="translate(560 104)">
+    <rect width="346" height="324" rx="26" fill="#0b141c" stroke="#d9e8f2" stroke-opacity=".18"/>
+    <rect x="18" y="20" width="310" height="284" rx="18" fill="url(#glass)" stroke="#e8f1f7" stroke-opacity=".1"/>
+    <circle cx="42" cy="43" r="3.2" fill="#e8a27c"/>
+    <circle cx="54" cy="43" r="3.2" fill="#6bd9c0"/>
+    <circle cx="66" cy="43" r="3.2" fill="#718592"/>
+    <text x="306" y="47" text-anchor="end" class="mono" font-size="8" fill="#7d919e">CANVAS / 01</text>
+
+    <g>
+      <rect x="44" y="76" width="102" height="126" rx="14" fill="#162630" stroke="#e8a27c" stroke-opacity=".5"/>
+      <rect x="58" y="90" width="74" height="68" rx="8" fill="url(#peach)" fill-opacity=".8"/>
+      <circle cx="95" cy="124" r="14" fill="#0b141c" fill-opacity=".58"/>
+      <path d="M90 117L102 124L90 131Z" fill="#f4f1e9"/>
+      <rect x="58" y="170" width="44" height="5" rx="2.5" fill="#f4f1e9" fill-opacity=".52"/>
+      <rect x="58" y="182" width="64" height="4" rx="2" fill="#f4f1e9" fill-opacity=".2"/>
+    </g>
+    <path d="M146 140C175 140 170 105 198 105" fill="none" stroke="#6bd9c0" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="198" cy="105" r="3.4" fill="#6bd9c0"/>
+    <g>
+      <rect x="198" y="84" width="108" height="132" rx="14" fill="#15252e" stroke="#6bd9c0" stroke-opacity=".42"/>
+      <rect x="212" y="98" width="80" height="72" rx="8" fill="#1f3741"/>
+      <circle cx="252" cy="134" r="20" fill="#e8a27c" fill-opacity=".72"/>
+      <circle cx="252" cy="134" r="10" fill="#f2c2a5" fill-opacity=".88"/>
+      <rect x="212" y="182" width="56" height="5" rx="2.5" fill="#f4f1e9" fill-opacity=".48"/>
+      <rect x="212" y="194" width="72" height="4" rx="2" fill="#f4f1e9" fill-opacity=".18"/>
+    </g>
+    <path d="M116 206C154 242 200 234 252 226" fill="none" stroke="#e8a27c" stroke-opacity=".58" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <circle cx="252" cy="226" r="3.2" fill="#e8a27c"/>
+    <g transform="translate(34 224)">
+      <rect width="28" height="40" rx="9" fill="#0b141c" stroke="#e8f1f7" stroke-opacity=".16"/>
+      <rect x="8" y="8" width="12" height="12" rx="3" fill="#e8a27c" fill-opacity=".8"/>
+      <rect x="8" y="25" width="12" height="3" rx="1.5" fill="#6bd9c0" fill-opacity=".8"/>
+    </g>
+    <g fill="#6bd9c0">
+      <rect x="282" y="256" width="34" height="4" rx="2" fill-opacity=".7"/>
+      <rect x="282" y="266" width="22" height="4" rx="2" fill-opacity=".38"/>
+    </g>
+  </g>
+
+  <g transform="translate(756 440)">
+    <circle cx="0" cy="0" r="34" fill="#0b141c" fill-opacity=".86" stroke="#e8a27c" stroke-opacity=".46"/>
+    <path d="M-7 -12L14 0L-7 12Z" fill="#f2c2a5"/>
+  </g>
+</svg>

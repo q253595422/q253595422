@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">DeepSeek Harness plugin experiments</title>
+  <desc id="desc">A dark editorial cover with modular plugin pieces orbiting a luminous core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081017"/>
+      <stop offset="1" stop-color="#132b34"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6bd9c0" stop-opacity=".28"/>
+      <stop offset=".6" stop-color="#e8a27c" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#e8a27c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#e8f0f5" stroke-opacity=".055"/>
+    </pattern>
+    <style>
+      text{font-family:Manrope,"PingFang SC",Arial,sans-serif}
+      .serif{font-family:"Instrument Serif","Iowan Old Style",Georgia,serif}
+      .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.15em}
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="32" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="32" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="538" rx="31" fill="none" stroke="#e8f0f5" stroke-opacity=".13"/>
+  <circle cx="720" cy="268" r="240" fill="url(#glow)"/>
+
+  <g class="mono" fill="#b6c6ce" font-size="10.5">
+    <text x="52" y="56">MALANG / PLUGIN EXPERIMENTS</text>
+    <text x="908" y="56" text-anchor="end">DEEPSEEK HARNESS / CORDIS</text>
+  </g>
+  <rect x="52" y="78" width="66" height="3" rx="1.5" fill="#6bd9c0"/>
+
+  <text x="50" y="188" class="serif" font-size="84" fill="#f4f1e9">Small tools,</text>
+  <text x="50" y="262" class="serif" font-size="84" font-style="italic" fill="#f2c2a5">deep roots.</text>
+  <text x="54" y="310" font-size="17" font-weight="600" fill="#d4dfe4">Memory · recycle bin · session archive · settings</text>
+  <text x="54" y="338" font-size="13" fill="#8ea1ad">Quiet fixes and useful surfaces for the DSH desktop.</text>
+
+  <g transform="translate(724 270)">
+    <circle r="150" fill="none" stroke="#e8f0f5" stroke-opacity=".13" stroke-dasharray="3 9"/>
+    <circle r="106" fill="none" stroke="#e8a27c" stroke-opacity=".28"/>
+    <circle r="62" fill="#0c1922" stroke="#6bd9c0" stroke-opacity=".5"/>
+    <rect x="-17" y="-26" width="34" height="52" rx="10" fill="#162d37" stroke="#e8a27c" stroke-opacity=".55"/>
+    <rect x="-7" y="-12" width="14" height="24" rx="5" fill="#6bd9c0" fill-opacity=".72"/>
+
+    <g>
+      <rect x="-142" y="-28" width="54" height="54" rx="16" fill="#12242d" stroke="#e8a27c" stroke-opacity=".5" transform="rotate(-18 -115 -1)"/>
+      <rect x="76" y="-114" width="54" height="54" rx="16" fill="#12242d" stroke="#6bd9c0" stroke-opacity=".5" transform="rotate(14 103 -87)"/>
+      <rect x="112" y="46" width="54" height="54" rx="16" fill="#12242d" stroke="#e8a27c" stroke-opacity=".42" transform="rotate(-11 139 73)"/>
+      <rect x="-72" y="102" width="54" height="54" rx="16" fill="#12242d" stroke="#6bd9c0" stroke-opacity=".42" transform="rotate(12 -45 129)"/>
+    </g>
+    <g fill="#e8a27c">
+      <circle cx="-115" cy="-1" r="5"/>
+      <circle cx="139" cy="73" r="5"/>
+    </g>
+    <g fill="#6bd9c0">
+      <circle cx="103" cy="-87" r="5"/>
+      <circle cx="-45" cy="129" r="5"/>
+    </g>
+  </g>
+
+  <g class="mono" fill="#7f949f" font-size="9">
+    <text x="54" y="494">OPEN SOURCE / MIT</text>
+    <text x="906" y="494" text-anchor="end">MEMORY / RECYCLE / ARCHIVE / SETTINGS</text>
+  </g>
+</svg>

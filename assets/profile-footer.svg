@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Malang — Let's make something that works.</title>
+  <defs>
+    <linearGradient id="footer-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081118"/>
+      <stop offset="1" stop-color="#132a33"/>
+    </linearGradient>
+    <radialGradient id="footer-glow">
+      <stop offset="0" stop-color="#e8a27c" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#e8a27c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="footer-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#e8f2f7" stroke-opacity=".045"/>
+    </pattern>
+    <style>
+      text{font-family:Manrope,ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif}
+      .serif{font-family:'Instrument Serif','Iowan Old Style',Baskerville,'Songti SC',STSong,Georgia,serif}
+      .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em}
+    </style>
+  </defs>
+  <rect width="1200" height="250" rx="30" fill="url(#footer-bg)"/>
+  <rect width="1200" height="250" rx="30" fill="url(#footer-grid)"/>
+  <circle cx="1060" cy="124" r="190" fill="url(#footer-glow)"/>
+  <circle cx="1060" cy="124" r="118" fill="none" stroke="#e8f2f7" stroke-opacity=".12"/>
+  <circle cx="1060" cy="124" r="82" fill="none" stroke="#e8a27c" stroke-opacity=".36" stroke-dasharray="3 9"/>
+  <circle cx="1060" cy="124" r="38" fill="#0b1820" stroke="#6bd9c0" stroke-opacity=".52"/>
+  <text x="1060" y="131" text-anchor="middle" class="serif" font-size="34" font-style="italic" fill="#f2c2a5">M</text>
+  <g class="mono" fill="#8fa4b0" font-size="9">
+    <text x="60" y="55">OPEN SOURCE / ALWAYS IN BETA</text>
+    <text x="60" y="216">AI AGENT TOOLS · PROMPT SYSTEMS · MULTI-AGENT · LOCAL-FIRST</text>
+    <text x="1140" y="216" text-anchor="end">© 2026–2027 MALANG</text>
+  </g>
+  <text x="58" y="124" font-size="48" font-weight="800" letter-spacing="-2.5" fill="#f4f1e9">Let's make something</text>
+  <text x="58" y="178" class="serif" font-size="54" font-style="italic" letter-spacing="-1.4" fill="#f2c2a5">that works.</text>
+  <path d="M60 188H264" stroke="#6bd9c0" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+</svg>

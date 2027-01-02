@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">NullCorp — an open-source AI workforce platform</title>
+  <desc id="desc">A dark burgundy editorial cover with a modular network of AI workers orbiting a core.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120b10"/>
+      <stop offset=".55" stop-color="#1b1017"/>
+      <stop offset="1" stop-color="#26151b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#e8a27c" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#e8a27c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a4efe0"/>
+      <stop offset="1" stop-color="#4eb6a3"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#f4e9dc" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+    <style>
+      text{font-family:Manrope,"PingFang SC",Arial,sans-serif}
+      .serif{font-family:"Instrument Serif","Iowan Old Style",Georgia,serif}
+      .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.15em}
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="32" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="32" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="538" rx="31" fill="none" stroke="#f4e9dc" stroke-opacity=".13"/>
+  <circle cx="730" cy="270" r="240" fill="url(#glow)" filter="url(#blur)"/>
+
+  <g class="mono" fill="#c2aeb6" font-size="10.5">
+    <text x="52" y="56">MALANG / SELECTED WORK 03</text>
+    <text x="908" y="56" text-anchor="end">AI WORKFORCE / SELF-HOSTED</text>
+  </g>
+  <rect x="52" y="78" width="66" height="3" rx="1.5" fill="#e8a27c"/>
+
+  <text x="50" y="190" class="serif" font-size="96" fill="#f4f1e9">NullCorp</text>
+  <text x="54" y="248" font-size="17" font-weight="600" fill="#f2c2a5">An open-source AI workforce platform</text>
+  <text x="54" y="278" font-size="13" fill="#bda5ad">Dispatch · workflow · knowledge gate · zero-dependency self-hosting</text>
+
+  <g transform="translate(54 354)">
+    <text x="0" y="0" class="serif" font-size="68" font-style="italic" fill="#e8a27c">0</text>
+    <path d="M48 34H102" stroke="#f4e9dc" stroke-opacity=".36"/>
+    <path d="M94 27L102 34L94 41" fill="none" stroke="#f4e9dc" stroke-opacity=".52"/>
+    <text x="124" y="0" class="serif" font-size="68" font-style="italic" fill="#f4f1e9">1</text>
+    <text x="3" y="44" class="mono" font-size="8" fill="#9e858f">IDEA TO AUTONOMY</text>
+  </g>
+
+  <g transform="translate(716 274)">
+    <circle r="158" fill="none" stroke="#f4e9dc" stroke-opacity=".13" stroke-dasharray="2 8"/>
+    <circle r="112" fill="none" stroke="#e8a27c" stroke-opacity=".34"/>
+    <circle r="62" fill="#24131b" stroke="#e8a27c" stroke-opacity=".52"/>
+    <circle r="62" fill="url(#glow)"/>
+    <text x="0" y="5" text-anchor="middle" class="mono" font-size="9" fill="#f2c2a5">CORE</text>
+
+    <g stroke="#f4e9dc" stroke-opacity=".2" stroke-width="1.2">
+      <path d="M0 0L-126 -78M0 0L108 -96M0 0L148 12M0 0L92 112M0 0L-62 140M0 0L-148 36"/>
+    </g>
+
+    <g>
+      <circle cx="-126" cy="-78" r="18" fill="#1a1016" stroke="#e8a27c" stroke-opacity=".66"/>
+      <circle cx="-126" cy="-78" r="5" fill="#e8a27c"/>
+      <circle cx="108" cy="-96" r="18" fill="#1a1016" stroke="#6bd9c0" stroke-opacity=".6"/>
+      <circle cx="108" cy="-96" r="5" fill="url(#mint)"/>
+      <circle cx="148" cy="12" r="18" fill="#1a1016" stroke="#e8a27c" stroke-opacity=".52"/>
+      <circle cx="148" cy="12" r="5" fill="#f2c2a5"/>
+      <circle cx="92" cy="112" r="18" fill="#1a1016" stroke="#6bd9c0" stroke-opacity=".52"/>
+      <circle cx="92" cy="112" r="5" fill="#6bd9c0"/>
+      <circle cx="-62" cy="140" r="18" fill="#1a1016" stroke="#e8a27c" stroke-opacity=".56"/>
+      <circle cx="-62" cy="140" r="5" fill="#e8a27c"/>
+      <circle cx="-148" cy="36" r="18" fill="#1a1016" stroke="#6bd9c0" stroke-opacity=".46"/>
+      <circle cx="-148" cy="36" r="5" fill="#6bd9c0"/>
+    </g>
+    <g class="mono" font-size="7.5" fill="#b79fa7">
+      <text x="-126" y="-48" text-anchor="middle">DISPATCH</text>
+      <text x="108" y="-66" text-anchor="middle">WORKFLOW</text>
+      <text x="176" y="15" text-anchor="middle">KNOWLEDGE</text>
+      <text x="92" y="144" text-anchor="middle">SQLITE</text>
+      <text x="-62" y="172" text-anchor="middle">SELF-HOST</text>
+      <text x="-174" y="39" text-anchor="middle">TS</text>
+    </g>
+  </g>
+
+  <g class="mono" fill="#a38c95" font-size="9">
+    <text x="54" y="494">v0.1.0 / MIT / 2 STARS</text>
+    <text x="906" y="494" text-anchor="end">MULTI-AGENT / TYPESCRIPT + SQLITE</text>
+  </g>
+</svg>

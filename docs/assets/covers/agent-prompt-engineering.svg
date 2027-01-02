@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Prompt Engineering — a loadable knowledge base</title>
+  <desc id="desc">A deep teal editorial cover with layered knowledge cards and a typographic architecture diagram.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071316"/>
+      <stop offset=".58" stop-color="#0b2022"/>
+      <stop offset="1" stop-color="#10302f"/>
+    </linearGradient>
+    <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5c5a8"/>
+      <stop offset="1" stop-color="#d17a58"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7f1e2"/>
+      <stop offset="1" stop-color="#46a899"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#e8f7f4" stroke-opacity=".05"/>
+    </pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#00100f" flood-opacity=".36"/></filter>
+    <style>
+      text{font-family:Manrope,"PingFang SC",Arial,sans-serif}
+      .serif{font-family:"Instrument Serif","Iowan Old Style",Georgia,serif}
+      .mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.15em}
+    </style>
+  </defs>
+  <rect width="960" height="540" rx="32" fill="url(#bg)"/>
+  <rect width="960" height="540" rx="32" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="538" rx="31" fill="none" stroke="#e8f7f4" stroke-opacity=".13"/>
+  <circle cx="770" cy="160" r="210" fill="#6bd9c0" fill-opacity=".07"/>
+  <circle cx="790" cy="420" r="220" fill="#e8a27c" fill-opacity=".08"/>
+
+  <g class="mono" fill="#b4ccc9" font-size="10.5">
+    <text x="52" y="56">MALANG / SELECTED WORK 04</text>
+    <text x="908" y="56" text-anchor="end">PROMPT / SKILL / EXPERT PACK</text>
+  </g>
+  <rect x="52" y="78" width="66" height="3" rx="1.5" fill="#6bd9c0"/>
+
+  <text x="50" y="168" class="serif" font-size="76" fill="#f4f1e9">Agent Prompt</text>
+  <text x="50" y="238" class="serif" font-size="84" font-style="italic" fill="#8fe7d7">Engineering</text>
+  <text x="54" y="284" font-size="17" font-weight="600" fill="#d3e4e1">A loadable knowledge base for better prompts.</text>
+  <text x="54" y="312" font-size="13" fill="#8fa8a4">Structured · reusable · evaluable · built to ship</text>
+
+  <g transform="translate(54 358)">
+    <g filter="url(#shadow)">
+      <rect x="0" y="28" width="224" height="94" rx="16" fill="#0b181a" stroke="#e8f7f4" stroke-opacity=".16" transform="rotate(-4 112 75)"/>
+      <rect x="20" y="16" width="224" height="94" rx="16" fill="#102426" stroke="#6bd9c0" stroke-opacity=".32" transform="rotate(-1 132 63)"/>
+      <rect x="40" y="4" width="224" height="94" rx="16" fill="#152d2e" stroke="#e8a27c" stroke-opacity=".44"/>
+    </g>
+    <text x="62" y="32" class="mono" font-size="8" fill="#e8a27c">LAYER 04 / EVALUATE</text>
+    <rect x="62" y="48" width="126" height="8" rx="4" fill="#f4f1e9" fill-opacity=".72"/>
+    <rect x="62" y="66" width="172" height="6" rx="3" fill="#f4f1e9" fill-opacity=".22"/>
+    <rect x="62" y="79" width="144" height="6" rx="3" fill="#f4f1e9" fill-opacity=".16"/>
+  </g>
+
+  <!-- knowledge architecture -->
+  <g transform="translate(604 114)">
+    <rect width="308" height="330" rx="24" fill="#0a1719" fill-opacity=".84" stroke="#dff2ee" stroke-opacity=".15"/>
+    <text x="22" y="34" class="mono" font-size="8" fill="#83a09b">KNOWLEDGE MAP / 05 STEPS</text>
+    <g stroke="#dff2ee" stroke-opacity=".18">
+      <path d="M42 76V274M42 76H88M42 126H88M42 176H88M42 226H88M42 274H88"/>
+    </g>
+    <g>
+      <circle cx="42" cy="76" r="6" fill="#e8a27c"/>
+      <circle cx="42" cy="126" r="6" fill="#6bd9c0"/>
+      <circle cx="42" cy="176" r="6" fill="#e8a27c"/>
+      <circle cx="42" cy="226" r="6" fill="#6bd9c0"/>
+      <circle cx="42" cy="274" r="6" fill="#f2c2a5"/>
+    </g>
+    <g font-size="11" font-weight="600" fill="#d9e8e5">
+      <text x="104" y="80">Define the outcome</text>
+      <text x="104" y="130">Write the constraint</text>
+      <text x="104" y="180">Compose the skill</text>
+      <text x="104" y="230">Evaluate the result</text>
+      <text x="104" y="278">Ship &amp; iterate</text>
+    </g>
+    <g class="mono" font-size="7" fill="#6f8a86">
+      <text x="104" y="95">01 / BRIEF</text>
+      <text x="104" y="145">02 / SYSTEM</text>
+      <text x="104" y="195">03 / BUILD</text>
+      <text x="104" y="245">04 / PROVE</text>
+      <text x="104" y="293">05 / LEARN</text>
+    </g>
+    <g transform="translate(202 58)">
+      <circle cx="0" cy="0" r="34" fill="#122a2b" stroke="#6bd9c0" stroke-opacity=".42"/>
+      <text x="0" y="-2" text-anchor="middle" class="serif" font-size="34" font-style="italic" fill="#8fe7d7">5</text>
+      <text x="0" y="15" text-anchor="middle" class="mono" font-size="6" fill="#a4bbb7">STEPS</text>
+    </g>
+    <rect x="22" y="304" width="264" height="1" fill="#dff2ee" fill-opacity=".13"/>
+    <text x="22" y="322" class="mono" font-size="7.5" fill="#78928e">PROMPT ENGINEERING AS AN ENGINEERING ASSET</text>
+  </g>
+
+  <g class="mono" fill="#8fa8a4" font-size="9">
+    <text x="54" y="494">1 STAR / MIT / PYTHON</text>
+    <text x="906" y="494" text-anchor="end">AGENT SKILL / KNOWLEDGE BASE</text>
+  </g>
+</svg>

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="obsidian">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Malang — AI Agent toolmaker. DeepSeek Harness plugins, prompt systems and open-source tools that work."
+    />
+    <meta name="theme-color" content="#091018" />
+    <link rel="canonical" href="https://q253595422.github.io/q253595422/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Malang — Signal Atelier" />
+    <meta property="og:description" content="AI Agent tools, DeepSeek Harness plugins and prompt systems that work." />
+    <meta property="og:url" content="https://q253595422.github.io/q253595422/" />
+    <meta property="og:image" content="https://q253595422.github.io/q253595422/assets/social-card.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Malang — Signal Atelier</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23091018'/%3E%3Cpath d='M16 46V18h8l8 12 8-12h8v28h-8V31l-8 11-8-11v15z' fill='%23e8a27c'/%3E%3Ccircle cx='51' cy='16' r='5' fill='%236bd9c0'/%3E%3C/svg%3E" />
+    <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-nav" id="siteNav">
+      <a class="brand" href="#top" aria-label="Malang Signal Atelier">
+        <span class="brand-mark">M</span>
+        <span class="brand-type">MALANG <small>ATELIER</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work" data-i18n="nav.work">作品</a>
+        <a href="#method" data-i18n="nav.method">方法</a>
+        <a href="#lab" data-i18n="nav.lab">实验室</a>
+        <a href="#signals" data-i18n="nav.signals">信号</a>
+        <a href="#connect" data-i18n="nav.connect">联系</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-pill" id="langToggle" type="button" aria-label="Switch language">中 / EN</button>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch theme">
+          <span class="theme-swatch"></span>
+        </button>
+        <a class="nav-cta" href="https://github.com/q253595422" target="_blank" rel="noreferrer">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+    <aside class="section-rail" aria-label="Section navigation">
+      <a href="#top" data-section="top" aria-label="Top"></a>
+      <a href="#work" data-section="work" aria-label="Work"></a>
+      <a href="#lab" data-section="lab" aria-label="Lab"></a>
+      <a href="#method" data-section="method" aria-label="Method"></a>
+      <a href="#signals" data-section="signals" aria-label="Signals"></a>
+      <a href="#connect" data-section="connect" aria-label="Connect"></a>
+    </aside>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-aurora" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow" data-reveal>
+              <span class="status-dot"></span>
+              <span data-i18n="hero.eyebrow">独立开发者 · AI Agent 工具作者</span>
+            </p>
+            <h1 id="hero-title" class="hero-title" data-reveal>
+              <span>Build tools</span>
+              <em>that feel inevitable.</em>
+            </h1>
+            <p class="hero-lede" data-i18n="hero.lede" data-reveal>
+              我把复杂的 AI 能力，做成真正能安装、能运行、能复用的工具。
+            </p>
+            <div class="hero-actions" data-reveal>
+              <a class="btn btn-primary" href="#work">
+                <span data-i18n="hero.ctaWork">进入作品宇宙</span>
+                <span class="btn-arrow" aria-hidden="true">↘</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/q253595422" target="_blank" rel="noreferrer">
+                <span data-i18n="hero.ctaGithub">GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <dl class="hero-stats" data-reveal>
+              <div>
+                <dt data-i18n="hero.statRepos">公开仓库</dt>
+                <dd data-signal="publicRepos">20</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.statStars">累计 Stars</dt>
+                <dd data-signal="totalStars">171</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.statContrib">年度贡献</dt>
+                <dd data-signal="yearTotal">406</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-portrait" data-reveal>
+            <div class="portrait-label portrait-label-top">
+              <span class="mono" data-i18n="hero.portraitLabel">MALANG / AI TOOLMAKER</span>
+              <span class="signal-line"></span>
+            </div>
+            <div class="portrait-stage">
+              <div class="orbit orbit-a" aria-hidden="true"></div>
+              <div class="orbit orbit-b" aria-hidden="true"></div>
+              <div class="orbit orbit-c" aria-hidden="true"></div>
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <figure class="portrait-frame">
+                <img src="assets/avatar.jpg" alt="Portrait of Malang" />
+              </figure>
+              <span class="orbit-node node-one" aria-hidden="true"></span>
+              <span class="orbit-node node-two" aria-hidden="true"></span>
+              <span class="orbit-node node-three" aria-hidden="true"></span>
+            </div>
+            <div class="portrait-foot">
+              <span class="mono">PIXEL / HUMAN / SIGNAL</span>
+              <span data-i18n="hero.portraitNote">上海 · 独立开发</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <a class="scroll-cue" href="#work">
+            <span class="scroll-line" aria-hidden="true"></span>
+            <span data-i18n="hero.scroll">向下探索</span>
+          </a>
+          <span class="hero-status mono" data-i18n="hero.status">OPEN SOURCE · ALWAYS SHIPPING</span>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span data-i18n="marquee">AI AGENTS · DEEPSEEK HARNESS · PROMPT SYSTEMS · GENERATIVE MEDIA · MULTI-AGENT · LOCAL-FIRST · </span>
+          <span data-i18n="marquee">AI AGENTS · DEEPSEEK HARNESS · PROMPT SYSTEMS · GENERATIVE MEDIA · MULTI-AGENT · LOCAL-FIRST · </span>
+        </div>
+      </div>
+
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="work.eyebrow" data-reveal>01 / SELECTED WORKS</p>
+            <h2 id="work-title" data-i18n="work.title" data-reveal>会呼吸的<em>系统</em></h2>
+          </div>
+          <p class="section-lede" data-i18n="work.lede" data-reveal>
+            四个旗舰项目与四个插件实验。拖动星轨，点击星体，查看每一个作品背后的故事。
+          </p>
+        </div>
+
+        <div class="work-stage" data-reveal>
+          <div class="work-visual">
+            <div class="orrery-wrap">
+              <canvas id="orreryCanvas" aria-label="Interactive project orrery"></canvas>
+              <div class="orrery-overlay">
+                <span class="mono" data-i18n="work.orbit">PROJECT ORRERY</span>
+                <span class="mono" data-i18n="work.drag">DRAG TO ORBIT</span>
+              </div>
+              <div class="orrery-hint">
+                <span class="hint-dot"></span>
+                <span data-i18n="work.hint">拖动旋转 · 滚轮缩放 · 点击星体</span>
+              </div>
+            </div>
+            <div class="work-rail" id="workRail" role="tablist" aria-label="Projects"></div>
+          </div>
+
+          <article class="work-detail" id="workDetail" aria-live="polite">
+            <div class="detail-cover">
+              <a class="detail-cover-link" id="detailCoverLink" href="https://github.com/q253595422/dsh-imagegen-video" target="_blank" rel="noreferrer">
+                <img id="detailCover" src="assets/covers/dsh-imagegen-video.svg" alt="" />
+                <span class="cover-action mono">OPEN REPOSITORY <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+            <div class="detail-body">
+              <p class="detail-meta">
+                <span class="detail-kind" id="detailKind">FLAGSHIP</span>
+                <span class="detail-index mono" id="detailIndex">01</span>
+              </p>
+              <p class="detail-kicker mono" id="detailName">dsh-imagegen-video</p>
+              <h3 id="detailTitle">团团 TV</h3>
+              <p class="detail-tagline" id="detailTagline"></p>
+              <p class="detail-description" id="detailDescription"></p>
+              <dl class="detail-facts" id="detailFacts"></dl>
+              <div class="detail-tags" id="detailTags"></div>
+              <div class="detail-links" id="detailLinks"></div>
+            </div>
+          </article>
+        </div>
+        <div class="work-footer">
+          <span class="mono" id="workCounter">01 / 08</span>
+          <a class="text-link" href="https://github.com/q253595422?tab=repositories" target="_blank" rel="noreferrer">
+            <span data-i18n="work.viewAll">查看全部仓库</span> <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section lab" id="lab" aria-labelledby="lab-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="lab.eyebrow" data-reveal>02 / PROMPT FOUNDRY</p>
+            <h2 id="lab-title" data-i18n="lab.title" data-reveal>把灵感变成<em>约束</em></h2>
+          </div>
+          <p class="section-lede" data-i18n="lab.lede" data-reveal>
+            这是 Prompt Constraints 的现场版本。选择六个维度，看看模糊的念头如何变成可执行的画面。
+          </p>
+        </div>
+
+        <div class="lab-shell" data-reveal>
+          <div class="lab-controls">
+            <div class="lab-controls-head">
+              <span class="mono">SIX LAYERS / ONE PROMPT</span>
+              <button class="mini-btn" id="resetPrompt" type="button" data-i18n="lab.reset">重置</button>
+            </div>
+            <div class="prompt-controls" id="promptControls"></div>
+            <div class="prompt-presets" id="promptPresets"></div>
+            <button class="shuffle-btn" id="shufflePrompt" type="button">
+              <span class="shuffle-icon" aria-hidden="true">✦</span>
+              <span data-i18n="lab.shuffle">随机组合</span>
+            </button>
+            <div class="prompt-dna" id="promptDNA" aria-hidden="true"></div>
+          </div>
+          <div class="lab-output">
+            <div class="output-glow" aria-hidden="true"></div>
+            <div class="output-top">
+              <span class="mono" data-i18n="lab.live">LIVE PROMPT</span>
+              <span class="strength"><span class="strength-dot"></span><span id="promptStrength">100%</span></span>
+            </div>
+            <p class="prompt-text" id="promptText" aria-live="polite"></p>
+            <div class="prompt-chips" id="promptChips"></div>
+            <div class="output-actions">
+              <button class="copy-btn" id="copyPrompt" type="button">
+                <span class="copy-icon" aria-hidden="true">⌘</span>
+                <span data-i18n="lab.copy">复制提示词</span>
+              </button>
+              <span class="copy-state" id="copyState" aria-live="polite"></span>
+            </div>
+            <div class="output-art" aria-hidden="true">
+              <div class="art-ring ring-one"></div>
+              <div class="art-ring ring-two"></div>
+              <div class="art-orb"></div>
+              <span class="art-mark mono">MC / 26</span>
+            </div>
+          </div>
+        </div>
+        <p class="lab-note" data-i18n="lab.footer">
+          基于 prompt-constraints 的六层约束模型 · 英文提示词可直接用于生图 / 视频模型
+        </p>
+      </section>
+
+      <section class="section method" id="method" aria-labelledby="method-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="method.eyebrow" data-reveal>03 / HOW I BUILD</p>
+            <h2 id="method-title" data-i18n="method.title" data-reveal>从信号到<em>交付</em></h2>
+          </div>
+          <p class="section-lede" data-i18n="method.lede" data-reveal>
+            少一点一次性演示，多一点能安装、能验证、能持续迭代的工具。
+          </p>
+        </div>
+        <div class="method-grid" id="methodGrid" data-reveal></div>
+      </section>
+
+      <section class="section signals" id="signals" aria-labelledby="signals-title">
+        <div class="signals-grid">
+          <div class="signals-copy">
+            <p class="eyebrow" data-i18n="signals.eyebrow" data-reveal>04 / LIVE SIGNALS</p>
+            <h2 id="signals-title" data-i18n="signals.title" data-reveal>一年的<em>信号脉冲</em></h2>
+            <p class="section-lede" data-i18n="signals.lede" data-reveal>
+              每一格是一天。把公开贡献、仓库与语言构成放在同一张图里，记录持续构建的节奏。
+            </p>
+            <dl class="signal-stats" data-reveal>
+              <div>
+                <dt data-i18n="signals.contributions">2026 贡献</dt>
+                <dd data-signal="yearTotal">406</dd>
+              </div>
+              <div>
+                <dt data-i18n="signals.repos">公开仓库</dt>
+                <dd data-signal="publicRepos">20</dd>
+              </div>
+              <div>
+                <dt data-i18n="signals.stars">累计 Stars</dt>
+                <dd data-signal="totalStars">171</dd>
+              </div>
+              <div>
+                <dt data-i18n="signals.followers">关注者</dt>
+                <dd data-signal="followers">2</dd>
+              </div>
+            </dl>
+            <div class="language-panel" data-reveal>
+              <div class="language-head">
+                <span class="mono" data-i18n="signals.languages">主要语言</span>
+                <span class="mono" id="languageTotal">—</span>
+              </div>
+              <div class="language-bars" id="languageBars"></div>
+            </div>
+            <p class="signals-note mono" data-i18n="signals.updated">数据由 GitHub GraphQL 自动生成</p>
+          </div>
+          <div class="signals-visual" data-reveal>
+            <canvas id="pulseCanvas" aria-label="Radial contribution heatmap"></canvas>
+            <img class="signals-fallback" src="assets/contribution-pulse.svg" alt="2026 contribution pulse" />
+            <div class="pulse-tooltip" id="pulseTooltip" role="status"></div>
+            <div class="pulse-corner mono" data-i18n="signals.tooltip">点击或悬停查看</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="connect" id="connect" aria-labelledby="connect-title">
+        <div class="connect-orbit" aria-hidden="true"></div>
+        <div class="connect-inner" data-reveal>
+          <p class="eyebrow" data-i18n="connect.eyebrow">05 / CONNECT</p>
+          <h2 id="connect-title" data-i18n="connect.title">一起做点<em>能运行</em>的东西。</h2>
+          <p data-i18n="connect.lede">
+            如果你也在做 AI Agent、DeepSeek Harness 插件或提示词系统，欢迎从项目和文档开始交流。
+          </p>
+          <div class="connect-actions">
+            <a class="btn btn-primary" href="https://github.com/q253595422/tuantuan-feedback" target="_blank" rel="noreferrer">
+              <span data-i18n="connect.feedback">产品反馈</span><span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/q253595422?tab=repositories" target="_blank" rel="noreferrer">
+              <span data-i18n="connect.repos">全部仓库</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-mark" aria-hidden="true">M</div>
+      <p class="eyebrow" data-i18n="footer.eyebrow">OPEN SOURCE / ALWAYS IN BETA</p>
+      <h2 data-i18n="footer.title">Let's make something <em>that works.</em></h2>
+      <div class="footer-bottom">
+        <span class="footer-identity">
+          <img src="assets/avatar.jpg" alt="" />
+          <span>
+            <strong>Malang</strong>
+            <small data-i18n="footer.note">AI Agent 工具开发者 · DeepSeek Harness 插件 · 提示词工程 · 多智能体</small>
+          </span>
+        </span>
+        <span class="footer-note mono" data-i18n="connect.footerNote">Built with constraints. Shipped with care.</span>
+        <a class="text-link" href="#top"><span data-i18n="footer.backTop">返回顶部</span> <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="assets/signals.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
